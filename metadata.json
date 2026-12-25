@@ -1,0 +1,6 @@
+{
+  "name": "Кубомир",
+  "description": "Браузерная воксельная песочница с процедурной генерацией холмистого ландшафта, свободным исследованием, разрушением и установкой блоков.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
